@@ -1,0 +1,19 @@
+{
+  "name": "symocli",
+  "version": "1.0.0",
+  "description": "A real-time system monitoring CLI tool with stream-based data processing",
+  "main": "bin/sysmon.js",
+  "bin": {
+    "symocli": "./bin/sysmon.js"
+  },
+  "scripts": {
+    "start": "node bin/sysmon.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
